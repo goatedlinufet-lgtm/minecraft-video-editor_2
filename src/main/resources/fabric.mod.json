@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "oneclientstudio",
+  "version": "0.9.0",
+  "name": "OneClient Studio",
+  "environment": "client",
+  "entrypoints": { "client": ["studio.mc.StudioMod"] },
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
